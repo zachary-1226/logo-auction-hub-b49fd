@@ -1,0 +1,22 @@
+[project]
+name = "logo-auction-hub"
+version = "1.0.0"
+description = "A premium local platform for logo auctions and designer showcasing."
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Zachary" }
+]
+dependencies = [
+    "Django>=4.0.5",
+    "Pillow>=9.0.0",
+]
+
+[tool.poetry]
+name = "logo-auction-hub"
+version = "1.0.0"
+description = "A premium local platform for logo auctions and designer showcasing."
+authors = ["Zachary"]
+
+[scripts]
+start = "python auction_host.py runserver"
